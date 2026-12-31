@@ -19,7 +19,7 @@
         <key>SOFTWARETYPE</key>
         <string>JDK</string>
         <key>SEARCH_URL</key>
-        <string>https://jdk.java.net/25</string>
+        <string>https://jdk.java.net/archive</string>
         <key>SEARCH_PATTERN</key>
         <string>(?P&lt;url&gt;https://download.java.net/java/GA/jdk25.*?/.*?/openjdk-25.*?macos-aarch64_bin\.tar\.gz)</string>
     </dict>
