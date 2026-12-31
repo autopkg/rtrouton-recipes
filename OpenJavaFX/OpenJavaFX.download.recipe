@@ -14,10 +14,12 @@
          <string>OpenJFX</string>
          <key>SOFTWARETITLE</key>
          <string>JavaFX</string>
+        <key>ARCH</key>
+        <string>x64</string>
         <key>SEARCH_URL</key>
         <string>https://gluonhq.com/products/javafx</string>
         <key>SEARCH_PATTERN</key>
-        <string>(?P&lt;url&gt;http://gluonhq.com/download/javafx-[\S]+sdk-mac)</string>
+        <string>(?P&lt;url&gt;https://download2\.gluonhq\.com/openjfx/(?P&lt;version&gt;[0-9.]+)/openjfx-[0-9.]+_osx-%ARCH%_bin-sdk\.zip)</string>
     </dict>
     <key>MinimumVersion</key>
     <string>1.0.0</string>
